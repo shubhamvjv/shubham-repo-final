@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: {{ values.name }}
+  description: {{ values.description }}
+  annotations:
+    github.com/project-slug: {{ values.owner }}/{{ values.name }}
+  tags:
+    - nextjs
+    - react
+    - static-site
+    - github-pages
+spec:
+  type: website
+  lifecycle: experimental
+  owner: {{ values.owner }}
